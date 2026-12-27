@@ -78,3 +78,6 @@ I do not plan to maintain it regularly or add more color schemes. If you want a 
 
 This theme was originally made for my custom dotfiles. You can also check out [my-dots](https://github.com/FavnyWasTaken/my-dots).
 
+## Archive
+
+This project has been archived cuz the author of the project for which this script was made has started creating various themes independently.
